@@ -3,5 +3,9 @@
  "ultima_rodada": null,
  "vistos": {},
  "pendentes": {},
- "progresso": {}
+ "progresso": {
+  "concluidas": [
+   "sao-paulo.estadao.com.br/|1996"
+  ]
+ }
 }
